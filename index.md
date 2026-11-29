@@ -9,10 +9,9 @@ Un environnement récent et un éditeur de texte suffisent.
 
 <ul>
   {% for post in site.posts | sort: "date" | reverse %}
-    <a href="{{ post.url }}"><li style="list-style:none; display: block; border: 1px solid; border-radius: 1rem;">
+    <a href="{{ post.url }}" style="text-decoration:none;"><li style="list-style:none; display: block; border: 1px solid; border-radius: 1rem; padding: 1rem;">
       <h2 id="{{ post.title | slugify }}" style="text-decoration:none;">{{ post.title }}</h2>
       {{ post.excerpt }}
-      </a>
-    </li>
+    </li></a>
   {% endfor %}
 </ul>
