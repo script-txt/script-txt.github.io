@@ -1,6 +1,6 @@
 ---
 title: Lorem ipsum
-categories: "This is a long category" Testing
+categories: [This is a long category] Testing
 tags: Lorem Ipsum Sample
 ---
 
