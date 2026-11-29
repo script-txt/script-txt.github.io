@@ -9,7 +9,7 @@ Un environnement récent et un éditeur de texte suffisent.
 
 <ul>
   {% for post in site.posts | sort: "date" | reverse %}
-    <a href="{{ post.url }}" style="text-decoration:none; color:"><li style="list-style:none; display: block; border: 1px solid light-dark(#121212, #fff); border-radius: 1rem; padding-top: 0; padding-left: 1rem; padding-right: 1rem;">
+    <a href="{{ post.url }}" style="text-decoration:none; color: light-dark(#121212, #fff);"><li style="list-style:none; display: block; border: 1px solid light-dark(#121212, #fff); border-radius: 1rem; padding-top: 0; padding-left: 1rem; padding-right: 1rem;">
       <h2 id="{{ post.title | slugify }}" style="text-decoration:none;">{{ post.title }}</h2>
       {{ post.excerpt }}
     </li></a>
