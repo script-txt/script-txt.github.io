@@ -20,6 +20,7 @@ nav ul { display: flex; flex-wrap: wrap; /*gap: .5rem 1rem;*/ }
 nav summary { font-style: bold; }
 aside { display: none; }
 blockquote { font-style: italic; border-left: 1px solid; padding-left: 1rem; margin: 0; }
+code { font-size: 1rem }
 pre { overflow-x: auto; }
 img { display: block; max-width: 100%; height: auto; border-radius: 1rem; }
 .tags { border-radius: 999px; /*color: light-dark(#AC8E68, #A2845E); */border: 1px solid; padding: 0.25rem; font-size: 1rem; }
