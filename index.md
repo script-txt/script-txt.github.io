@@ -12,6 +12,5 @@ Un environnement récent et un éditeur de texte suffisent.
       <h2 id="{{ post.title | slugify }}" style="text-decoration:none;">{{ post.title }}</h2>
       {{ post.excerpt }}
     </li></a>
-  <br>
   {% endfor %}
 </ul>
