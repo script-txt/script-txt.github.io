@@ -12,6 +12,7 @@ body { display: grid; grid-template-columns: minmax(0, 1fr); max-width: 80rem; m
 header { grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: left; border-bottom: 1px solid; font-weight: 1000; }
 header, nav, main, aside { padding: 1rem }
 main { max-width: 40rem; }
+b { font-weight: 400 }
 main ul { margin: 0; padding-left:0; }
 main h1 { margin-top: 0; font-size: 1.35rem; font-weight: 1000; }
 main h2 { border-bottom: 1px solid; font-size: 1.35rem; font-weight: 1000; }
@@ -31,16 +32,16 @@ img { display: block; max-width: 100%; height: auto; border-radius: 1rem; }
 .categories { text-decoration: none; }
 
 @media (min-width: 48rem) {
-  body { grid-template-columns: 14rem minmax(0, 1fr); font-size: 1.15rem; }
+  body { grid-template-columns: 14rem minmax(0, 1fr); font-size: 1.2rem; }
   main h1 { margin-top: 0; font-size: 1.15rem; font-weight: 1000; }
-  main h2 { border-bottom: 1px solid; font-size: 1.15rem; font-weight: 1000; }
+  main h2 { border-bottom: 1px solid; font-size: 1.2rem; font-weight: 1000; }
   nav, aside { position: sticky; top: 0; align-self: start; max-height: 100vh; overflow-y: auto; }
   nav ul { flex-direction: column; gap: .5rem; }
 }
 
 @media (min-width: 64rem) {
-  body { grid-template-columns: 13rem 40rem 13rem; justify-content: center; font-size: 1.15rem; }
-  main h1 { margin-top: 0; font-size: 1.15rem; font-weight: 1000; }
+  body { grid-template-columns: 13rem 40rem 13rem; justify-content: center; font-size: 1.2rem; }
+  main h1 { margin-top: 0; font-size: 1.2rem; font-weight: 1000; }
   main h2 { border-bottom: 1px solid; font-size: 1.15rem; font-weight: 1000; }
   aside { display: block; }
 }
