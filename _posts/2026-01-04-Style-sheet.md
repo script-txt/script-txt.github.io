@@ -1,4 +1,9 @@
-## h2 Heading
+---
+title: Style sheet is a long title
+categories: Sample
+tags: Test, Notes
+---
+Heading is here.
 Emphasis, aka italics, with *asterisks* or _underscores_.
 Strong emphasis, aka bold, with **asterisks** or __underscores__.
 Combined emphasis with **asterisks and _underscores_**.
