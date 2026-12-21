@@ -30,6 +30,7 @@ img { display: block; max-width: 100%; height: auto; border-radius: 1rem; }
 /*.categories { border-radius: 999px; color: light-dark(#fff, #000); border: 1px solid; border-color: light-dark(#fff, #000); background: light-dark(#000, #fff); padding: 0.25rem; font-size: small; }*/
 .categories { text-decoration: none; }
 th { border-bottom: 1px solid; }
+table { border-collapse: collapse; }
 
 @media (min-width: 48rem) {
   body { grid-template-columns: 14rem minmax(0, 1fr); font-size: 1.3rem; }
