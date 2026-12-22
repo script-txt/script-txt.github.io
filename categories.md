@@ -7,6 +7,8 @@ tags: Categories
 To be defined
 
 {% for post in site.posts %}
+{% for category in post.categories %}
 ## {{ post.categories | sort: "categories" }}
 [{{ post.title }}]({{ post.url }})
+{% endfor %}
 {% endfor %}
