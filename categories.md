@@ -20,11 +20,6 @@ To be defined
 {% for post in site.posts %}
 {% for category in post.categories %}
 {{ category | group-by: "categories" }}
-{% endfor %}
-{% endfor %}
-
-### Loop 2
-{% for category in site.categories %}
-{{ category | group-by: "categories" }}
 [{{ post.title }}]({{ post.url }})
+{% endfor %}
 {% endfor %}
