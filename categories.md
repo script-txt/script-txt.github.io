@@ -6,4 +6,4 @@ tags: Categories
 ---
 To be defined
 
-{{ site.posts | sort: "categories" }}
+{{ site.posts | post.categories | sort: "categories" }}
