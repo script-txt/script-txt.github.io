@@ -1,7 +1,10 @@
 ---
 title: Index
 nav_order: 1
+categories: Pages
+tags: Index
 ---
+
 Cette documentation présente l'installation et l'utilisation du projet.
 <b>Présentation.</b> Le projet fournit une bibliothèque simple, sans dépendance.
 Un environnement récent et un éditeur de texte suffisent.
