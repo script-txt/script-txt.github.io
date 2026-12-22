@@ -2,6 +2,6 @@
 title: Now
 nav_order: 10
 categories: Pages
-tags: Updates
+tags: Meta
 ---
 This is a future *Now* page.
