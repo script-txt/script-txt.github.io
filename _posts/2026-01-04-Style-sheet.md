@@ -1,7 +1,7 @@
 ---
 title: Style sheet is a long title
 categories: Sample
-tags: Test Notes
+tags: Test
 ---
 Heading is here.
 Emphasis, aka italics, with *asterisks* or _underscores_.
