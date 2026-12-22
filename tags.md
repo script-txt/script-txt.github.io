@@ -2,6 +2,6 @@
 title: Tags
 nav_order: 5
 categories: Pages
-tags: Tags
+tags: Meta
 ---
 To be defined
