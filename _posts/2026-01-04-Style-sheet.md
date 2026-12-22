@@ -15,16 +15,9 @@ Strikethrough uses two tildes. ~~Scratch this.~~
 #### h4 Heading
 ##### h5 Heading
 ###### h6 Heading
-
 Alternatively, for H1 and H2, an underline-ish style:
-
 Alt-H1
-======
-
 Alt-H2
-------
-
-------
 
 # Emphasis
 
@@ -97,8 +90,6 @@ _This is italic text_
 You can tell GitHub to ignore (or escape) Markdown formatting by using \ before the Markdown character.
 
 Let's rename \*our-new-project\* to \*our-old-project\*.
-
-------
 
 ## Links
 
@@ -358,7 +349,7 @@ Three or more...
 
 Hyphens
 
-***
+
 
 Asterisks
 
