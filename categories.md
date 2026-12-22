@@ -6,9 +6,7 @@ tags: Categories
 ---
 To be defined
 
-{% for post in site.posts %}
-{% for category in post.categories %}
-## {{ category | group-by:"categories"}}
+{% for category in site.posts.categories %}
+## {{ category }}
 [{{ post.title }}]({{ post.url }})
-{% endfor %}
 {% endfor %}
