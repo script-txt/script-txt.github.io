@@ -5,3 +5,6 @@ categories: Pages
 tags: Meta
 ---
 To be defined
+
+### Loop 2
+{{ site.posts | map: "tags" }}
