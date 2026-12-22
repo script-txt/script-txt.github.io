@@ -4,7 +4,7 @@ categories: Pages
 tags: Blank
 ---
 
-<center><em></em>This page intentionally left blank</em></center>[^1]
+*This page intentionally left blank*[^1]
 <br>
 <br>
 <br>
@@ -20,5 +20,4 @@ tags: Blank
 <br>
 <br>
 <br>
-
 [^1]: See [the recommendations](https://www.ppsstudios.com/tpilb/takepart.html) of the This page intentionally left blank (TPILB) project
