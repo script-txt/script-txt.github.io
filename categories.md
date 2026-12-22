@@ -5,3 +5,5 @@ categories: Pages
 tags: Categories
 ---
 To be defined
+
+{{ site.posts | sort: "categories" }}
