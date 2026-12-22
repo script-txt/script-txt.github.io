@@ -8,7 +8,7 @@ To be defined
 
 {% for post in site.posts %}
 {% for category in post.categories %}
-## {{ post.categories | sort: "categories" | group-by:"categories" }}
+## {{ category }}
 [{{ post.title }}]({{ post.url }})
 {% endfor %}
 {% endfor %}
