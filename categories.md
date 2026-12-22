@@ -2,7 +2,7 @@
 title: Categories
 nav_order: 4
 categories: Pages
-tags: Categories
+tags: Meta
 ---
 To be defined
 
