@@ -16,5 +16,15 @@ To be defined
 ### Site.categories
 {{ site.categories }}
 
+### Loop
+{% for post in site.posts %}
+{% for category in post.categories %}
+{{ category }}
+{% endfor %}
+{% endfor %}
+
 ### Site.posts
 {{ site.posts }}
+
+### Where
+TBD
