@@ -3,4 +3,4 @@ title: Tags
 nav_order: 5
 ---
 
-{% site.posts | post.tags %}
+{% site.posts | group_by:"tags" %}
