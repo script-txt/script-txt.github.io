@@ -1,10 +1,9 @@
 ---
-title: Catégories
+title: Categories
 nav_order: 2
 categories: Pages
 tags:
 ---
-
 <index>
   <ul>
   {% for post in site.posts %}
