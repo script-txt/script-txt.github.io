@@ -15,4 +15,4 @@ To be defined
 {% endfor %}
 
 ### Loop 2
-{{ site.pages | map: "category" }}
+{{ site.pages | map: "categories" }}
