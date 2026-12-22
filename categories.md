@@ -7,9 +7,9 @@ tags: Meta
 To be defined
 
 ### Loop 1
-{% for post in site.posts %}
-{% for category in post.categories | group-by: "categories" %}
-{{ category }}
+{% for post in site.posts | group-by: "categories" %}
+{% for category in post.categories %}
+## {{ category }}
 [{{ post.title }}]({{ post.url }})
 {% endfor %}
 {% endfor %}
