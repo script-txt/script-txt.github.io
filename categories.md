@@ -19,12 +19,6 @@ To be defined
 ### Loop
 {% for post in site.posts %}
 {% for category in post.categories %}
-{{ category }}
+{{ category | group-by: "categories" }}
 {% endfor %}
 {% endfor %}
-
-### Site.posts
-{{ site.posts }}
-
-### Where
-TBD
