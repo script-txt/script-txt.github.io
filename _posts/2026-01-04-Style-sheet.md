@@ -10,16 +10,11 @@ Combined emphasis with **asterisks and _underscores_**.
 Strikethrough uses two tildes. ~~Scratch this.~~
 **This is bold text**
 
-
 ### h3 Heading
 #### h4 Heading
-##### h5 Heading
-###### h6 Heading
 Alternatively, for H1 and H2, an underline-ish style:
 Alt-H1
 Alt-H2
-
-# Emphasis
 
 Emphasis, aka italics, with *asterisks* or _underscores_.
 
