@@ -13,3 +13,11 @@ To be defined
 [{{ post.title }}]({{ post.url }})
 {% endfor %}
 {% endfor %}
+
+### Loop 2
+{% for category in site.categories %}
+{% for post.categories | where: category %}
+## {{ category }}
+[{{ post.title }}]({{ post.url }})
+{% endfor %}
+{% endfor %}
