@@ -1,8 +1,6 @@
 ---
 title: Categories
-nav_order: 2
-categories: Pages
-tags:
+nav_order: 4
 ---
 <index>
   <ul>
