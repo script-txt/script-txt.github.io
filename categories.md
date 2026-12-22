@@ -16,7 +16,7 @@ To be defined
 
 ### Loop 2
 {% for category in site.categories %}
-{% for post.categories | where: category %}
+{% for post.categories | where: "category" %}
 ## {{ category }}
 [{{ post.title }}]({{ post.url }})
 {% endfor %}
