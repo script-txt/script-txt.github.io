@@ -8,8 +8,8 @@ To be defined
 
 ### Loop 1
 {% for post in site.posts %}
-{% for category in post.categories %}
-## {{ category | sort: "categories" }}
+{% for category in post.categories | sort: "categories" %}
+## {{ category }}
 [{{ post.title }}]({{ post.url }})
 {% endfor %}
 {% endfor %}
