@@ -11,3 +11,4 @@ To be defined
 ## {{ post.category}}
 [{{ post.title }}]({{ post.url }})
 {% endfor %}
+{% endfor %}
