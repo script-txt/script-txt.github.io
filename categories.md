@@ -12,3 +12,9 @@ To be defined
 [{{ post.title }}]({{ post.url }})
 {% endfor %}
 {% endfor %}
+
+### Site.categories
+{{ site.categories }}
+
+### Site.posts
+{{ site.posts }}
