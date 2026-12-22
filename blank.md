@@ -1,11 +1,10 @@
 ---
 title: Blank
-nav_order: 99
 categories: Pages
 tags: Blank
 ---
 
-<center>*This page intentionally left blank* [^1]</center>
+<center><em></em>This page intentionally left blank</em></center>[^1]
 <br>
 <br>
 <br>
