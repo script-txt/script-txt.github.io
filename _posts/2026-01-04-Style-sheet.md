@@ -1,6 +1,6 @@
 ---
 title: Style sheet is a long title
-categories: Sample
+categories: Sample Testing
 tags: Test
 ---
 Heading is here.
