@@ -1,7 +1,7 @@
 ---
 title: Lorem ipsum
 categories: Testing
-tags: Lorem Ipsum Sample
+tags: Lorem
 ---
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis semper risus neque, at laoreet eros auctor nec. Ut turpis velit, lacinia sed pretium et, sodales quis libero.
