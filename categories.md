@@ -6,7 +6,7 @@ tags: Categories
 ---
 To be defined
 
-{% for post in site.posts | where: "type", mini limit:1 %}
+{% for post in site.posts %}
 ## {{ post.categories | sort: "categories" }}
 [{{ post.title }}]({{ post.url }})
 {% endfor %}
