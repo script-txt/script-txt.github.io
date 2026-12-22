@@ -5,23 +5,21 @@ categories: Pages
 tags: Blank
 ---
 
-*This page intentionally left blank* [^1]
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<center>*This page intentionally left blank* [^1]</center>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
 [^1]: See [the recommendations](https://www.ppsstudios.com/tpilb/takepart.html) of the This page intentionally left blank (TPILB) project
