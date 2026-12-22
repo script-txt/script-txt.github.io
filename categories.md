@@ -1,5 +1,5 @@
 ---
-title: Catégories
+title: Categories
 nav_order: 4
 categories: Pages
 tags: Categories
