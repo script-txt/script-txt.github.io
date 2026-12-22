@@ -13,3 +13,6 @@ To be defined
 [{{ post.title }}]({{ post.url }})
 {% endfor %}
 {% endfor %}
+
+### Loop 2
+{{ site.pages | map: "category" }}
