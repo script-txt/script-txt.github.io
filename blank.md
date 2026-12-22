@@ -4,7 +4,7 @@ categories: Pages
 tags: Blank
 ---
 
-*This page intentionally left blank*[^1]
+*This page intentionally left blank* [^1]
 <br>
 <br>
 <br>
