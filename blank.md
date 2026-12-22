@@ -1,7 +1,8 @@
 ---
-Title: Blank
-Categories: Pages
-Tags: Blank
+title: Blank
+nav_order: 99
+categories: Pages
+tags: Blank
 ---
 
 *This page intentionally left blank[^1]*
