@@ -6,6 +6,7 @@ tags: Meta
 ---
 To be defined
 
-## {{ posts.categories | group-by: "categories" }}
+{% for post in site.posts %}
+## {{ post.categories | group-by: "categories" }}
 [{{ post.title }}]({{ post.url }})
 {% endfor %}
