@@ -8,5 +8,5 @@ Un environnement récent et un éditeur de texte suffisent.
 <a href="{{ post.url }}" style="text-decoration:none; display: block;">
 {% for post in site.posts | sort: "date" | reverse %}
 ## {{ post.title }}
-{{ post.excerpt | truncatewords: 40 }}
+{{ post.excerpt | truncatewords: 30 }}
 {% endfor %}
