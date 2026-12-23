@@ -6,9 +6,11 @@ Cette documentation présente l'installation et l'utilisation du projet. Le proj
 Un environnement récent et un éditeur de texte suffisent.
 
 {% for post in site.posts | sort: "date" | reverse %}
-<a href="{{ post.url }}" style="text-decoration:none; color: light-dark(#000, #fff);"><li style="list-style:none; display: block;/*border: 1px solid light-dark(#000, #fff); border-radius: 1rem; padding-top: 0; margin-top: 0; padding-left: 1rem; padding-right: 1rem;*/">
+<a href="{{ post.url }}" style="text-decoration:none; color: light-dark(#000, #fff);">
+<li style="list-style:none; display: block;">
 <h2 id="{{ post.title | slugify }}" style="text-decoration:none;">{{ post.title }}</h2>
-{{ post.excerpt | truncatewords: 30 }}
-</li></a>
+{{ post.excerpt }}
+</li>
+</a>
 {% endfor %}
 </ul>
