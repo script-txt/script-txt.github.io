@@ -8,7 +8,7 @@ Un environnement récent et un éditeur de texte suffisent.
 <ul>
 {% for post in site.posts | sort: "date" | reverse %}
 <a href="{{ post.url }}" style="text-decoration:none; display: block;">
-<li><h2>{{ post.title }}</h2>
+<li style="list-style:none; display: block;"><h2>{{ post.title }}</h2>
 {{ post.excerpt | truncatewords: 30 }}
 </a>
 </li>
