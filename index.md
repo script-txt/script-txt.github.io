@@ -9,7 +9,7 @@ Un environnement récent et un éditeur de texte suffisent.
   {% for post in site.posts | sort: "date" | reverse %}
     <a href="{{ post.url }}" style="text-decoration:none; color: light-dark(#000, #fff);"><li style="list-style:none; display: block;">
       <h2 id="{{ post.title | slugify }}" style="text-decoration:none;">{{ post.title }}</h2>
-      {{ post.excerpt }}
+      {{ post.excerpt | truncatewords: 30 }}
     </li></a>
   {% endfor %}
   </ul>
