@@ -1,7 +1,7 @@
 ---
 title: Liquid tags are great
 categories: Notes
-tags: Jekyll Liquid
+tags: Code Liquid Jekyll
 ---
 
 There is logic with `Liquid`, but sometimes you just need a little help.
