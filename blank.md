@@ -1,6 +1,7 @@
 ---
 title: Blank
 categories: Pages
+tags: Meta
 ---
 
 *This page intentionally left blank* [^1]
