@@ -10,6 +10,14 @@ To be defined
 {% for post in site.posts | sort: categories %}
 {% for category in post.categories %}
 ## {{ category }}
-[{{ post.title }}]({{ post.url }})
+{{ post.title }}, [via]({{ post.url }})
+{% endfor %}
+{% endfor %}
+
+### Loop 2
+{% for category in site.categories %}
+{% capture category_name %}{{ category | first }}{% endcapture %}
+## {{ category_name }}
+{% for post in site.categories[category_name] %}
 {% endfor %}
 {% endfor %}
