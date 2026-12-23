@@ -1,7 +1,6 @@
 ---
 title: Blank
 categories: Pages
-tags: Blank
 ---
 
 *This page intentionally left blank* [^1]
