@@ -2,8 +2,7 @@
 title: Index
 nav_order: 1
 ---
-Cette documentation présente l'installation et l'utilisation du projet.
-<b>Présentation.</b> Le projet fournit une bibliothèque simple, sans dépendance.
+Cette documentation présente l'installation et l'utilisation du projet. Le projet fournit une bibliothèque simple, sans dépendance.
 Un environnement récent et un éditeur de texte suffisent.
 <index>
   <ul>
