@@ -6,7 +6,7 @@ tags: Jekyll Liquid
 
 Testing `Rouge` linting on this solution to listing Jekyll site categories with `Liquid`:
 
-```liquid
+:::liquid
 {% for category in site.categories %}
 {% capture category_name %}{{ category | first }}{% endcapture %}
 ## {{ category_name }}
@@ -14,6 +14,6 @@ Testing `Rouge` linting on this solution to listing Jekyll site categories with 
 {{ post.title }}, [via]({{ post.url }})
 {% endfor %}
 {% endfor %}
-```
+:::
 
 - WebJeda (2016) Three simple steps to setup Jekyll categories and tags, Jekyll, WebJeda, [via](https://blog.webjeda.com/jekyll-categories)
