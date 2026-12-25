@@ -16,5 +16,4 @@ The end
 {% for item in site.data.test %}
 | Name | Key | Other key |
 | --- | --- | --- |
-| {{ item.name }} | {{ item.key }} | {{ item.other_key }} |
-{% endfor %}
+| {% for item in site.data.test %}{{ item.name }}{% endfor %} | {% for item in site.data.test %}{{ item.key }}{% endfor %}  | {% for item in site.data.test %}{{ item.other_key }}{% endfor %} }} |
