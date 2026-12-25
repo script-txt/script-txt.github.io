@@ -4,7 +4,8 @@ categories: Test
 tags: Data
 nav_order: 40
 ---
-# This is a data test
+
+This is a `Jekyll data` test.
 
 {% for item in site.data.test %}
 ## The item key has value {{ item.key }}
