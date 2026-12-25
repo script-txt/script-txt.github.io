@@ -12,3 +12,9 @@ Ending
 {% endfor %}
 
 The end
+
+{% for item in site.data.test %}
+| Name | Key | Other key |
+| --- | --- | --- |
+| {{ item.name }} | {{ item.key }} | {{ item.other_key }} |
+{% endfor %}
