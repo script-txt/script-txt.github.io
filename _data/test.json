@@ -1,4 +1,5 @@
 {
+  {
   "name": "one",
   "key": "value1",
   "other_key": "other_value1"
@@ -12,5 +13,6 @@
   "name": "three",
   "key": "value3",
   "other_key": "other_value3"
+}
 }
 
