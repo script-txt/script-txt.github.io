@@ -1,4 +1,17 @@
-{object:
-  {key: value},
-  {other_key: other_value}
+{
+  name: one,
+  key: value1,
+  other_key: other_value
+},
+{
+  name: two,
+  key: value2,
+  other_key: other_value
 }
+,
+{
+  name: three,
+  key: value3,
+  other_key: other_value
+}
+
