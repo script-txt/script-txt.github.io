@@ -7,7 +7,7 @@ nav_order: 40
 # This is a data test
 
 {% for item in site.data.test.object %}
-## {{ item.key }} has value {{ item.value }}
+## The item key has value {{ item.key }}
 Ending
 {% endfor %}
 
