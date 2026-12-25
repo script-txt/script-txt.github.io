@@ -1,17 +1,16 @@
 {
-  name: one,
-  key: value1,
-  other_key: other_value
+  "name": "one",
+  "key": "value1",
+  "other_key": "other_value1"
 },
 {
-  name: two,
-  key: value2,
-  other_key: other_value
-}
+  "name": "otwo",
+  "key": "value2",
+  "other_key": "other_value2"}
 ,
 {
-  name: three,
-  key: value3,
-  other_key: other_value
+  "name": "three",
+  "key": "value3",
+  "other_key": "other_value3"
 }
 
