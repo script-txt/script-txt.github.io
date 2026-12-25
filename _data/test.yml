@@ -1,0 +1,11 @@
+- name: One
+  key: value1
+  other_key: other_value1
+
+- name: Two
+  key: value2
+  other_key: other_value2
+
+- name: Three
+  key: value3
+  other_key: other_value3
